@@ -1,3 +1,5 @@
+> **Maintenance has moved to the [Jellyfin Plugins monorepo](https://github.com/nothing2obvi/jellyfin-plugins/tree/main/VersionNotifier).** This repository and its existing releases remain available for installed catalogs and direct downloads.
+
 # Version Notifier
 
 <p align="center"><img src="assets/version-notifier.png" alt="Version Notifier" width="600"></p>
